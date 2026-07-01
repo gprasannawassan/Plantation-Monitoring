@@ -1,0 +1,5 @@
+train: /content/drive/MyDrive/plantation_data/images/train
+val: /content/drive/MyDrive/plantation_data/images/val
+
+nc: 3  # Number of classes
+names: ['dead', 'good', 'stunted']
